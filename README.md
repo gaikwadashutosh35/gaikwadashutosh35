@@ -88,6 +88,26 @@ Full Stack Engineering · Backend & API Engineering · AI / LLM Product Engineer
 
 ## Featured Projects
 
+<details open>
+<summary><b>Web Product Scraper</b> — Chrome extension that turns shop pages into spreadsheets</summary>
+
+<br/>
+
+A free, open-source Chrome extension (Manifest V3) that reads an online shop's product pages and exports them as Excel, CSV, JSON, a Shopify or WooCommerce import file, a photo ZIP or a PDF catalogue.
+
+| | |
+|:--|:--|
+| **Stack** | TypeScript · Chrome Extension (Manifest V3) · cheerio · esbuild · Vitest · GitHub Actions |
+| **Scale** | Up to 500 listing pages per run; dedicated readers for Shopify, WooCommerce, Magento 2, BigCommerce and more |
+| **Performance** | Opens only a few tabs at once, waits between page loads and slows down when a site starts refusing |
+| **Security** | Shop access is requested one site at a time; the scraped list stays in the browser's local storage |
+| **Impact** | Free, no account; repeat runs mark price changes and send a notification when a price drops |
+| **Repository** | [gaikwadashutosh35/web-product-scraper](https://github.com/gaikwadashutosh35/web-product-scraper) · [Chrome Web Store](https://chromewebstore.google.com/detail/web-product-scraper/kadmncbolnfbdlklpnghcgagelbljjhn) |
+
+Shared parsing code with one adapter per platform, plus structured-data readers, runs the same in unit tests (366 tests against saved shop pages) and inside the extension bundle. CI runs the tests, both typechecks and the extension build on every pull request.
+
+</details>
+
 <details>
 <summary><b>Project Management System</b> — Full stack team collaboration platform</summary>
 
