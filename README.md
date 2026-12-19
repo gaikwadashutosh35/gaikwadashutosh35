@@ -108,6 +108,26 @@ Shared parsing code with one adapter per platform, plus structured-data readers,
 
 </details>
 
+<details>
+<summary><b>AirAware AI</b> — Air-quality assistant for daily choices (Hack2skill PromptWars)</summary>
+
+<br/>
+
+A GenAI-assisted web app that turns clearly labelled air-quality model forecasts, plus optional household and routine answers, into explainable daily actions, indoor-air suggestions and sustainable swaps.
+
+| | |
+|:--|:--|
+| **Stack** | React · TypeScript · Express · Zod · Supabase · Netlify · Gemini and Claude APIs |
+| **Scale** | Searches places across India; 48-hourly forecasts for PM2.5, PM10, NO₂, SO₂, O₃ and CO from the Open-Meteo Air Quality API |
+| **Performance** | Forecasts cached for 10 minutes; requests rate-limited per user |
+| **Security** | AI answers must pass schema and content checks or fall back to fixed rules; AI never sees coordinates, and location is rounded to about 1 km |
+| **Impact** | Shows forecasts as forecasts, with source, time and limitations, and calculates no AQI of its own |
+| **Repository** | [gaikwadashutosh35/airaware-ai](https://github.com/gaikwadashutosh35/airaware-ai) · [Live app](https://airaware-ai.netlify.app) |
+
+Fixed rules compare the next 24 hours of PM2.5 and PM10 with India's CPCB 24-hour limits and produce the suggestions; the optional AI step can only select, order and time them, never change the advice or the data.
+
+</details>
+
 ---
 
 ## Experience
