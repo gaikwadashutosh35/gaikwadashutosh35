@@ -109,82 +109,22 @@ Shared parsing code with one adapter per platform, plus structured-data readers,
 </details>
 
 <details>
-<summary><b>Project Management System</b> — Full stack team collaboration platform</summary>
+<summary><b>AirAware AI</b> — Air-quality assistant for daily choices (Hack2skill PromptWars)</summary>
 
 <br/>
 
-A full stack project management platform that lets teams create projects, invite collaborators, track issues and communicate in real time.
+A GenAI-assisted web app that turns clearly labelled air-quality model forecasts, plus optional household and routine answers, into explainable daily actions, indoor-air suggestions and sustainable swaps.
 
 | | |
 |:--|:--|
-| **Stack** | React · Spring Boot · Spring Security · JWT · Tailwind CSS · Shadcn UI |
-| **Scale** | Multi-user, multi-project workspaces with subscription-based project limits |
-| **Performance** | Search and filtering across projects and issues; real-time chat for instant updates |
-| **Security** | Stateless JWT authentication with Spring Security; protected routes for authenticated users |
-| **Impact** | Centralises project onboarding, issue tracking and team communication in one tool |
-| **Repository** | [gaikwadashutosh35/ProjectManagementSystem](https://github.com/gaikwadashutosh35/ProjectManagementSystem) |
+| **Stack** | React · TypeScript · Express · Zod · Supabase · Netlify · Gemini and Claude APIs |
+| **Scale** | Searches places across India; 48-hourly forecasts for PM2.5, PM10, NO₂, SO₂, O₃ and CO from the Open-Meteo Air Quality API |
+| **Performance** | Forecasts cached for 10 minutes; requests rate-limited per user |
+| **Security** | AI answers must pass schema and content checks or fall back to fixed rules; AI never sees coordinates, and location is rounded to about 1 km |
+| **Impact** | Shows forecasts as forecasts, with source, time and limitations, and calculates no AQI of its own |
+| **Repository** | [gaikwadashutosh35/airaware-ai](https://github.com/gaikwadashutosh35/airaware-ai) · [Live app](https://airaware-ai.netlify.app) |
 
-Built as a decoupled React frontend and Spring Boot backend. Users sign up, create projects, invite team members by email, raise and track issues, and chat in real time inside each project. Free, monthly and annual subscription tiers control project limits, and every API is secured with Spring Security and JWT.
-
-</details>
-
-<details>
-<summary><b>Crypto Trading Platform</b> — Full stack trading platform with AI assistant</summary>
-
-<br/>
-
-A cryptocurrency trading platform with wallet management, two-factor authentication and an AI chatbot for real-time market data.
-
-| | |
-|:--|:--|
-| **Stack** | React · Spring Boot · CoinGecko API · AI Chatbot |
-| **Scale** | Live market data across listed cryptocurrencies via the CoinGecko API |
-| **Performance** | Real-time price and market information surfaced through the UI and chatbot |
-| **Security** | Two-factor authentication and secured wallet operations |
-| **Impact** | Combines trading, wallet management and AI-assisted market insight in one product |
-| **Repository** | [View on Portfolio](https://www.ashutoshgaikwad.com/) |
-
-The backend exposes trading and wallet services through Spring Boot, while the React frontend delivers dashboards and order flows. An AI chatbot answers market questions using live CoinGecko data, and community features such as giveaways drive engagement.
-
-</details>
-
-<details>
-<summary><b>Midas Transaction Engine</b> — Event-driven transaction processing (J.P. Morgan)</summary>
-
-<br/>
-
-An event-driven transaction processing service built during the J.P. Morgan Advanced Software Engineering program.
-
-| | |
-|:--|:--|
-| **Stack** | Java · Spring Boot · Apache Kafka · Spring Data JPA · H2 · Maven |
-| **Scale** | Kafka-based streaming designed to absorb high transaction throughput |
-| **Performance** | Asynchronous message consumption decoupled from persistence |
-| **Security** | Transaction validation before persistence; balances exposed through a controlled REST API |
-| **Impact** | Demonstrates production-style financial transaction architecture |
-| **Repository** | [gaikwadashutosh35/forage-midas](https://github.com/gaikwadashutosh35/forage-midas) |
-
-Integrated Kafka with Spring Boot to consume transactions, validated and persisted them with Spring Data JPA, called an external incentive service through RestTemplate, and built a REST API that returns user balances — all verified with Maven tests.
-
-</details>
-
-<details>
-<summary><b>Occasion Date Reminder</b> — Angular reminder application</summary>
-
-<br/>
-
-A web application to record important occasions and get reminded before they arrive.
-
-| | |
-|:--|:--|
-| **Stack** | Angular 15 · TypeScript · SCSS · HTML |
-| **Scale** | Single-page application with modular Angular components and services |
-| **Performance** | Angular production builds with ahead-of-time compilation |
-| **Security** | API calls routed through a configured development proxy |
-| **Impact** | Helps users never miss birthdays, anniversaries and key dates |
-| **Repository** | [gaikwadashutosh35/OccasionDateReminder](https://github.com/gaikwadashutosh35/OccasionDateReminder) |
-
-Built with Angular CLI using a component and service architecture, typed models in TypeScript and SCSS styling, with unit tests powered by Karma.
+Fixed rules compare the next 24 hours of PM2.5 and PM10 with India's CPCB 24-hour limits and produce the suggestions; the optional AI step can only select, order and time them, never change the advice or the data.
 
 </details>
 
